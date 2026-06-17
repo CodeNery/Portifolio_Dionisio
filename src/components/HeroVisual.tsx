@@ -3,7 +3,6 @@ import React from 'react';
 
 export default function HeroVisual() {
     return (
-        // Adicionado px-4 nas laterais para criar uma margem de segurança para as bordas dos balões
         <div className="relative w-full h-[550px] flex items-center justify-center px-4">
 
             {/* Card Central da Foto (Z-index na frente e totalmente estático) */}

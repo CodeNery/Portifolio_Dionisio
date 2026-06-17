@@ -13,7 +13,11 @@ export default function Navbar() {
                 <a href="#contato" className="hover:text-blue-500 transition-colors">Contato</a>
             </div>
 
-
+            <a
+                href="#contato"
+                className="px-4 py-2 text-blue-500 rounded-lg text-sm font-semibold hover:bg-blue-500/10 transition-all duration-300"
+            >
+            </a>
         </nav>
     );
 }
